@@ -1,6 +1,11 @@
 Sku字段中有图片，需自行实现
 
-
+在点击时触发
+~~~
+upload_spec_field 
+upload_spec_index  
+~~~
+两个值会有变化
 
 
 例如
