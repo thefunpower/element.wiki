@@ -1,5 +1,8 @@
 Sku字段中有图片，需自行实现
 
+可以复制`form/sku.php`代码至自己项目目录，自行修改代码。调用时传`file`字段完整的`sku.php`路径。
+
+
 在点击时触发
 ~~~
 upload_spec_field 
